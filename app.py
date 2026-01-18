@@ -38,11 +38,9 @@ Extract factual claims involving:
 - statistics
 - financial figures
 - technical specifications
-
-Return ONLY a numbered list.
-Each item must be ONE factual claim.
+Return only a numbered list.
+Each item must be One factual claim.
 No explanations.
-
 Example:
 1. India’s GDP was $3.4 trillion in 2023.
 2. Apple’s market cap crossed $3 trillion in 2024.
@@ -59,7 +57,6 @@ Claim: {claim}
 
 Live web evidence:
 {evidence}
-
 Classify the claim as:
 - Verified
 - Inaccurate
@@ -90,7 +87,7 @@ if uploaded_file:
             claims.append({"claim": line.split(".", 1)[1].strip()})
 
     if not claims:
-        st.warning("No verifiable factual claims found in this document.")
+        st.warning("No verifiable factual claims found")
         st.stop()
 
 
